@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7efe6"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
+    <linearGradient id="kraft" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b98a55"/><stop offset=".3" stop-color="#d7aa72"/><stop offset=".7" stop-color="#c89660"/><stop offset="1" stop-color="#a77a47"/></linearGradient>
+    <linearGradient id="kraft2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a87b4a"/><stop offset=".35" stop-color="#c99b66"/><stop offset="1" stop-color="#97693b"/></linearGradient>
+    <pattern id="beans" width="28" height="22" patternUnits="userSpaceOnUse">
+      <rect width="28" height="22" fill="#4a2c1a"/>
+      <ellipse cx="9" cy="7" rx="8" ry="5.5" fill="#6b3f22"/><path d="M2 7h14" stroke="#2e190d" stroke-width="1.5"/>
+      <ellipse cx="22" cy="16" rx="8" ry="5.5" fill="#5b3420"/><path d="M15 16h14" stroke="#2e190d" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="flour" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f3ead8"/><circle cx="3" cy="3" r="1.4" fill="#e3d6bb"/><circle cx="8" cy="7" r="1.1" fill="#e9dec7"/></pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="240" fill="#fff" opacity=".45"/>
+  <ellipse cx="400" cy="528" rx="300" ry="30" fill="#10223a" opacity=".14"/>
+  <!-- back pouch (small) -->
+  <g transform="translate(470 210)">
+    <path d="M10 0h190l10 300c-30 12-180 12-210 0z" fill="url(#kraft2)"/>
+    <path d="M10 22h190" stroke="#8a6238" stroke-width="3" stroke-dasharray="6 5"/>
+    <rect x="45" y="110" width="120" height="110" rx="55" fill="url(#flour)" stroke="#8a6238" stroke-opacity=".35" stroke-width="3"/>
+    <rect x="40" y="56" width="130" height="38" rx="6" fill="#f7f5f0" opacity=".92"/>
+    <text x="105" y="81" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#10223a">FLOUR 250g</text>
+  </g>
+  <!-- front pouch -->
+  <g transform="translate(200 120)">
+    <path d="M14 0h250l14 400c-40 16-238 16-278 0z" fill="url(#kraft)"/>
+    <path d="M14 0h250l2 26H12z" fill="#000" opacity=".06"/>
+    <path d="M14 32h250" stroke="#8a6238" stroke-width="3" stroke-dasharray="7 5"/>
+    <path d="M40 4v26M238 4v26" stroke="#fff" stroke-opacity=".2" stroke-width="4"/>
+    <rect x="62" y="70" width="154" height="46" rx="8" fill="#10223a"/>
+    <text x="139" y="100" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#e0b66a">COFFEE 500g</text>
+    <rect x="70" y="150" width="138" height="190" rx="69" fill="url(#beans)" stroke="#8a6238" stroke-opacity=".4" stroke-width="3"/>
+    <rect x="80" y="160" width="20" height="120" rx="10" fill="#fff" opacity=".18"/>
+    <path d="M26 30l-6 360" stroke="#fff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- loose beans -->
+  <g fill="#5b3420"><ellipse cx="168" cy="512" rx="12" ry="8" transform="rotate(-20 168 512)"/><ellipse cx="190" cy="522" rx="12" ry="8" transform="rotate(25 190 522)"/><ellipse cx="148" cy="526" rx="12" ry="8"/></g>
+  <g stroke="#2e190d" stroke-width="1.6"><path d="M158 516l20-8M182 516l16 12M138 526h20"/></g>
+</svg>

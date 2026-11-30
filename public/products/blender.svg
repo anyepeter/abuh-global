@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5e8cc"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4250"/><stop offset=".35" stop-color="#5b6576"/><stop offset=".55" stop-color="#2a303b"/><stop offset="1" stop-color="#171b22"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c2ce"/><stop offset=".4" stop-color="#f1f4f8"/><stop offset="1" stop-color="#8c97a6"/></linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity=".15"/><stop offset=".8" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#e8761f"/></linearGradient>
+    <linearGradient id="mango" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".6" stop-color="#f4a03a"/><stop offset="1" stop-color="#d9582b"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="250" r="230" fill="#fff" opacity=".45"/>
+  <ellipse cx="400" cy="530" rx="210" ry="26" fill="#10223a" opacity=".14"/>
+  <!-- jar -->
+  <path d="M300 92h200l-22 300H322z" fill="#e8eef5" opacity=".45"/>
+  <path d="M318 230h164l-10 162H328z" fill="url(#juice)"/>
+  <path d="M318 230c30 10 60-8 82 0s58 10 82 0" fill="none" stroke="#ffd59a" stroke-width="6"/>
+  <path d="M300 92h200l-22 300H322z" fill="url(#jar)" stroke="#cdd6e1" stroke-width="3"/>
+  <path d="M500 130c60 0 70 20 70 70s-10 90-80 110" fill="none" stroke="#cdd6e1" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+  <path d="M340 110l-10 260" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".6"/>
+  <g fill="#10223a" opacity=".35" font-family="Arial,sans-serif" font-size="12" font-weight="700"><path d="M460 150h16M462 200h14M464 250h12M466 300h10" stroke="#10223a" stroke-width="3"/></g>
+  <!-- lid -->
+  <rect x="290" y="70" width="220" height="30" rx="10" fill="#1d232c"/>
+  <rect x="370" y="46" width="60" height="30" rx="8" fill="#2a303b"/>
+  <!-- collar + base -->
+  <rect x="316" y="388" width="168" height="26" rx="6" fill="url(#steel)"/>
+  <path d="M290 414h220l24 106H266z" fill="url(#base)"/>
+  <rect x="352" y="446" width="96" height="44" rx="22" fill="#121820"/>
+  <circle cx="400" cy="468" r="15" fill="url(#steel)"/>
+  <circle cx="372" cy="468" r="4" fill="#c8963e"/><circle cx="428" cy="468" r="4" fill="#2ecc71"/>
+  <!-- fruit -->
+  <g transform="translate(560 452)">
+    <ellipse cx="40" cy="64" rx="56" ry="10" fill="#10223a" opacity=".12"/>
+    <ellipse cx="40" cy="30" rx="52" ry="36" fill="url(#mango)" transform="rotate(-18 40 30)"/>
+    <path d="M60 -4c14-8 26-6 32 0-10 8-22 8-32 0z" fill="#3c8d4a"/>
+  </g>
+  <g transform="translate(160 470)">
+    <ellipse cx="34" cy="50" rx="42" ry="8" fill="#10223a" opacity=".12"/>
+    <circle cx="34" cy="24" r="30" fill="#f6c23e"/>
+    <circle cx="34" cy="24" r="22" fill="#ffe08a"/>
+    <path d="M34 4v40M14 24h40M20 10l28 28M48 10L20 38" stroke="#f6c23e" stroke-width="2"/>
+  </g>
+</svg>

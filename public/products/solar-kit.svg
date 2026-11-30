@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f9"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.12" r="0.5"><stop offset="0" stop-color="#f5e8cc"/><stop offset="1" stop-color="#f5e8cc" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b4f86"/><stop offset="1" stop-color="#10223a"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9dee6"/><stop offset="1" stop-color="#9aa5b4"/></linearGradient>
+    <linearGradient id="bat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4250"/><stop offset=".6" stop-color="#262c36"/><stop offset="1" stop-color="#1a1f27"/></linearGradient>
+    <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="bulb" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fffdf5"/><stop offset=".7" stop-color="#fbf1d6"/><stop offset="1" stop-color="#e9d7a8"/></radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <ellipse cx="400" cy="512" rx="330" ry="34" fill="#10223a" opacity=".12"/>
+  <!-- panel leaning -->
+  <g transform="translate(120 92) skewX(-8)">
+    <rect x="0" y="0" width="330" height="400" rx="10" fill="url(#frame)"/>
+    <rect x="12" y="12" width="306" height="376" rx="4" fill="url(#cell)"/>
+    <g stroke="#8fb0dd" stroke-opacity=".45" stroke-width="2">
+      <path d="M88.5 12v376M165 12v376M241.5 12v376"/>
+      <path d="M12 59h306M12 106h306M12 153h306M12 200h306M12 247h306M12 294h306M12 341h306"/>
+    </g>
+    <rect x="12" y="12" width="306" height="376" rx="4" fill="url(#glare)"/>
+  </g>
+  <path d="M396 470l40 44" stroke="#9aa5b4" stroke-width="10" stroke-linecap="round"/>
+  <!-- battery -->
+  <g transform="translate(470 300)">
+    <rect x="0" y="22" width="210" height="190" rx="14" fill="url(#bat)"/>
+    <rect x="0" y="22" width="210" height="34" rx="14" fill="#4a5363"/>
+    <rect x="30" y="4" width="34" height="26" rx="5" fill="#c0392b"/>
+    <rect x="146" y="4" width="34" height="26" rx="5" fill="#222"/>
+    <rect x="34" y="96" width="142" height="64" rx="8" fill="#c8963e"/>
+    <text x="105" y="125" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#10223a">12V 100Ah</text>
+    <text x="105" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#10223a" opacity=".75">DEEP CYCLE GEL</text>
+    <rect x="196" y="56" width="6" height="150" rx="3" fill="#fff" opacity=".08"/>
+  </g>
+  <!-- cable -->
+  <path d="M497 304c-20-40 -60-30 -70 10" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+  <!-- controller -->
+  <g transform="translate(560 196)">
+    <rect width="130" height="92" rx="12" fill="#f4f6f9" stroke="#cfd6e0" stroke-width="2"/>
+    <rect x="16" y="16" width="98" height="38" rx="5" fill="#123049"/>
+    <text x="65" y="42" text-anchor="middle" font-family="Courier New,monospace" font-size="20" font-weight="700" fill="#7ee0b5">13.6V</text>
+    <circle cx="30" cy="72" r="6" fill="#2ecc71"/><circle cx="50" cy="72" r="6" fill="#c8963e"/><circle cx="70" cy="72" r="6" fill="#cfd6e0"/>
+  </g>
+  <!-- bulbs -->
+  <g transform="translate(300 438)">
+    <ellipse cx="26" cy="64" rx="30" ry="6" fill="#10223a" opacity=".12"/>
+    <rect x="12" y="38" width="28" height="24" rx="4" fill="#d9dee6"/>
+    <path d="M12 44h28M12 50h28M12 56h28" stroke="#9aa5b4" stroke-width="2"/>
+    <circle cx="26" cy="22" r="24" fill="url(#bulb)"/>
+  </g>
+  <g transform="translate(240 446) scale(.85)">
+    <ellipse cx="26" cy="64" rx="30" ry="6" fill="#10223a" opacity=".12"/>
+    <rect x="12" y="38" width="28" height="24" rx="4" fill="#d9dee6"/>
+    <path d="M12 44h28M12 50h28M12 56h28" stroke="#9aa5b4" stroke-width="2"/>
+    <circle cx="26" cy="22" r="24" fill="url(#bulb)"/>
+  </g>
+</svg>
