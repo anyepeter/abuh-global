@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, BriefcaseBusiness, CheckCircle2, GraduationCap, PackageSearch } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -21,9 +22,9 @@ export function Services() {
             intro="Every engagement starts with a written scope and a clear fee. You always know what you are getting, what it costs and when it will be done."
           />
           <Button asChild variant="outline" className="shrink-0 self-start lg:self-auto">
-            <a href="/#contact">
+            <Link href="/#contact">
               Discuss your needs <ArrowRight />
-            </a>
+            </Link>
           </Button>
         </div>
 

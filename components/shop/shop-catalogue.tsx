@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { ArrowRight, Clock, PackageSearch, Phone, Search, ShoppingBag, Truck, X } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -181,9 +182,9 @@ export function ShopCatalogue() {
                 Clear filters
               </Button>
               <Button asChild variant="default">
-                <a href="/#contact">
+                <Link href="/#contact">
                   Request sourcing <ArrowRight />
-                </a>
+                </Link>
               </Button>
             </div>
           </div>
@@ -202,9 +203,9 @@ export function ShopCatalogue() {
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Button asChild variant="gold" size="lg">
-                <a href="/#contact">
+                <Link href="/#contact">
                   Request sourcing <ArrowRight />
-                </a>
+                </Link>
               </Button>
               <Button asChild variant="outline-light" size="lg">
                 <a href={company.shopPhoneHref}>

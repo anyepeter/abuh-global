@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { ArrowRight, Menu, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -27,9 +28,9 @@ export function Navbar() {
       )}
     >
       <div className="container flex items-center justify-between gap-6">
-        <a href="/" aria-label="ABUH Global home" className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400">
+        <Link href="/" aria-label="ABUH Global home" className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400">
           <Logo />
-        </a>
+        </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           {navLinks.map((link) => (
@@ -49,9 +50,9 @@ export function Navbar() {
             {company.phoneDisplay}
           </a>
           <Button asChild variant="gold" size="sm" className="h-10 px-5">
-            <a href="/#contact">
+            <Link href="/#contact">
               Start a brief <ArrowRight />
-            </a>
+            </Link>
           </Button>
         </div>
 
@@ -80,9 +81,9 @@ export function Navbar() {
             <div className="mt-auto space-y-3">
               <SheetClose asChild>
                 <Button asChild variant="gold" className="w-full">
-                  <a href="/#contact">
+                  <Link href="/#contact">
                     Start a brief <ArrowRight />
-                  </a>
+                  </Link>
                 </Button>
               </SheetClose>
               <Button asChild variant="outline-light" className="w-full">

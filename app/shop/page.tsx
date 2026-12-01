@@ -6,7 +6,6 @@ import { Footer } from "@/components/site/footer";
 import { Navbar } from "@/components/site/navbar";
 import { ShopCatalogue } from "@/components/shop/shop-catalogue";
 import { company } from "@/lib/site";
-import { SAMPLE_CATALOGUE } from "@/lib/products";
 
 export const metadata: Metadata = {
   title: "Shop | ABUH GLOBAL LTD",

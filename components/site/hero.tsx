@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, Check, FileText } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -33,12 +34,12 @@ export function Hero() {
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="gold" size="lg">
-              <a href="/#contact">
+              <Link href="/#contact">
                 Start a sourcing brief <ArrowRight />
-              </a>
+              </Link>
             </Button>
             <Button asChild variant="outline-light" size="lg">
-              <a href="/#services">Explore our services</a>
+              <Link href="/#services">Explore our services</Link>
             </Button>
           </div>
 
